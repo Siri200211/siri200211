@@ -97,178 +97,74 @@ interests:
 
 ---
 
-## � Projects Overview
+## 📊 Project Portfolio
 
 <div align="center">
 
-```
-                    VENUKA'S PROJECT ECOSYSTEM
-                            (2023-2025)
+### 15+ Projects Across Multiple Domains
 
-    ┌─────────────────────────────────────────────────┐
-    │                 MERN STACK PROJECTS              │
-    ├─────────────────────────────────────────────────┤
-    │                                                  │
-    │  📊 Sales Dashboard    🔧 Fault Analysis        │
-    │     (SLT PEOTV)          (SLT PEOTV)           │
-    │     • CSV Upload       • Fault Logging          │
-    │     • Analytics        • Heat Maps              │
-    │     • Email Alerts     • Visualization          │
-    │                                                  │
-    │  👥 Employee System    🏨 Hotel Stock           │
-    │     • Shuttle Mgmt        • AI Bot              │
-    │     • Scheduling       • WhatsApp Integration   │
-    │     • Admin Panel      • Real-time Monitoring   │
-    │                                                  │
-    └─────────────────────────────────────────────────┘
-                            │
-                    ┌───────┴───────┐
-                    │               │
-            ┌──────▼──────┐   ┌────▼─────────┐
-            │ TRADITIONAL │   │  MODERN      │
-            │   STACK     │   │  STACK       │
-            ├─────────────┤   ├──────────────┤
-            │ • PHP       │   │ • Node.js    │
-            │ • MySQL     │   │ • Express    │
-            │ • HTML/CSS  │   │ • MongoDB    │
-            │             │   │ • React      │
-            │ Lifeyy      │   │ • JWT/Auth0  │
-            │ Insurance   │   │ • Tailwind   │
-            └─────────────┘   └──────────────┘
-```
+**Featured Focus Areas:**
+- 📊 Data Dashboards & Analytics
+- 👥 Employee Management Systems
+- 🏨 Inventory & Logistics
+- 🛡️ Security & Authentication
+- 💰 Financial & Business Systems
 
 </div>
-
-### 🎯 **6 Completed Projects | 5+ Technologies | 50+ Features**
 
 ---
 
-## 🎬 Simulations & Visualizations
+## 📈 Analytics & Performance
 
 <div align="center">
-
-### 💻 Live Development Animation
-
-<img src="https://media.giphy.com/media/SvckXWyzVMTPixASnD/giphy.gif" width="600" alt="Developer Coding" />
-
-</div>
-
-### 📊 Interactive Project Flow
 
 ```mermaid
-graph TB
-    A["User Request"] --> B{"Project Type?"}
-    B -->|"Data Management"| C["📊 Dashboard & Analytics"]
-    B -->|"System Management"| D["👥 Employee & Admin Systems"]
-    B -->|"Logistics & Automation"| E["🏨 Inventory & Tracking"]
+graph LR
+    A["15+ Projects"] -->|"MERN"| B["Data Dashboards"]
+    A -->|"Full Stack"| C["Web Apps"]
+    A -->|"Traditional"| D["Legacy Systems"]
     
-    C --> C1["SLT Sales Dashboard"]
-    C --> C2["SLT Fault Analysis"]
-    
-    D --> D1["Employee Management"]
-    D --> D2["Insurance System"]
-    
-    E --> E1["Hotel Stock System"]
-    
-    C1 --> F["✅ Delivered & Certified"]
-    C2 --> F
-    D1 --> G["✅ Deployed"]
-    D2 --> G
-    E1 --> H["✅ In Production"]
-```
-
-### 🔄 Tech Stack Distribution
-
-<div align="center">
-
-```
-╔════════════════════════════════════════════════════════╗
-║           TECHNOLOGY UTILIZATION ACROSS PROJECTS       ║
-╠════════════════════════════════════════════════════════╣
-║                                                        ║
-║  React             ████████████████████   100%         ║
-║  Node.js           ████████████████████   100%         ║
-║  MongoDB           ████████████████████   80%          ║
-║  Express.js        ████████████████████   100%         ║
-║  Tailwind CSS      ██████████████         60%          ║
-║  JavaScript        ████████████████████   100%         ║
-║  Authentication    ████████████████       80%          ║
-║  REST APIs         ████████████████████   100%         ║
-║                                                        ║
-╚════════════════════════════════════════════════════════╝
+    B --> E["✅ Production"]
+    C --> E
+    D --> E
 ```
 
 </div>
 
-### ⚡ Real-Time System Status
+### Technology Utilization
 
 <div align="center">
 
-![Analytics Dashboard](https://img.shields.io/badge/Dashboard-Real%20Time-00D9FF?style=for-the-badge&logo=grafana&logoColor=white)
-![Data Processing](https://img.shields.io/badge/Processing-LIVE-00FF00?style=for-the-badge&logo=fastapi&logoColor=white)
-![Database Sync](https://img.shields.io/badge/Sync-Active-FF6B6B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Authentication](https://img.shields.io/badge/Auth-Secured-3B82F6?style=for-the-badge&logo=auth0&logoColor=white)
+| Technology | Usage | Expertise |
+|-----------|-------|-----------|
+| **React** | 100% | ████████░░ |
+| **Node.js** | 100% | ████████░░ |
+| **MongoDB** | 80% | ███████░░░ |
+| **Express.js** | 100% | ████████░░ |
+| **JavaScript** | 100% | ████████░░ |
+| **TypeScript** | 75% | ███████░░░ |
+| **MySQL** | 65% | ██████░░░░ |
+| **Authentication** | 80% | ███████░░░ |
 
 </div>
 
-### 📈 Performance Metrics
-
-<div align="center">
-
-```
-╔═══════════════════════════════════════════════════════╗
-║          PROJECT PERFORMANCE & METRICS                ║
-╠═══════════════════════════════════════════════════════╣
-║                                                       ║
-║  📊 Data Processing Speed                            ║
-║     Sales Dashboard:      ███████████░░  94% fast    ║
-║     Fault Analysis:       ██████████░░░  92% fast    ║
-║                                                       ║
-║  🔐 Security Score                                   ║
-║     Authentication:       ███████████░░  98% secure  ║
-║     Data Encryption:      ███████████░░  97% secure  ║
-║                                                       ║
-║  ⚙️ System Uptime                                    ║
-║     Production Systems:   ███████████░░  99.8% up    ║
-║                                                       ║
-║  👥 Client Satisfaction                              ║
-║     Projects Delivered:   ███████████░░  100% happy  ║
-║                                                       ║
-╚═══════════════════════════════════════════════════════╝
-```
-
-</div>
-
-### 💾 Architecture Visualization
+### System Architecture
 
 <div align="center">
 
 ```
-        ┌─────────────────┐
-        │   Frontend      │
-        │   (React)       │
-        └────────┬────────┘
-                 │
-        ┌────────▼────────┐
-        │   API Gateway   │
-        │  (Node.js)      │
-        └────────┬────────┘
-                 │
-        ┌────────▼────────────────────┐
-        │   Application Servers       │
-        │    (Express.js)             │
-        └────────┬───────────────────┘
-                 │
-        ┌────────▼────────────────────┐
-        │  Database Layer             │
-        ├─────────────────────────────┤
-        │ MongoDB │ MySQL │ SQL Server│
-        └────────────────────────────┘
+Frontend (React, Next.js)
+         ↓
+API Gateway (Node.js)
+         ↓
+Application Servers (Express.js)
+         ↓
+Database Layer (MongoDB, MySQL, SQL Server)
 ```
 
 </div>
 
-### 🎨 Code Quality Metrics
+### Code Quality
 
 <div align="center">
 
@@ -279,43 +175,19 @@ graph TB
 
 </div>
 
-### 🚀 Development Timeline
+### Project Timeline
 
 <div align="center">
 
 ```
-2023                    2024                    2025
-  │                      │                      │
-  ├──▶ Insurance (Mar)   │                      │
-  │                      │                      │
-  │    ─────────────────▶├──▶ Employee (May)   │
-  │                      │                      │
-  │                      ├──▶ Fault (Dec)      │
-  │                      │                      │
-  │                      └─────────────────────▶├──▶ Sales Dashboard (Feb)
-  │                                             │
-  │                                             ├──▶ Hotel Stock (May) 🎯
-  │                                             │
-  └──────────────────────────────────────────▶ │ Current Active Development
-                                               ▼
-                                          On-going Projects
-                                          & Maintenance
+2023: Insurance System (PHP, MySQL)
+  ↓
+2024: Employee Management → Fault Analysis
+  ↓
+2025: Sales Dashboard → Hotel Stock System
+  ↓
+Present: 15+ Projects in Production
 ```
-
-</div>
-
-### 🎯 Developer Skills Matrix
-
-<div align="center">
-
-| Skill Area | Proficiency | Progress |
-|-----------|-------------|----------|
-| **Full Stack Development** | Advanced | ████████░░ 85% |
-| **MERN Stack** | Advanced | ███████░░░ 80% |
-| **Database Design** | Intermediate | ██████░░░░ 70% |
-| **System Architecture** | Intermediate | ██████░░░░ 70% |
-| **Problem Solving** | Expert | █████████░ 90% |
-| **Team Collaboration** | Advanced | ████████░░ 85% |
 
 </div>
 
@@ -325,13 +197,13 @@ graph TB
 
 <div align="center">
 
-### 🥇 **Cricket Champions**
+### 🥇 Cricket Champions
 Champions of the **SCC Hundred Cricket Tournament** (December 2023 - January 2024)
 
-### 📜 **Work Certification**
+### 📜 Work Certification
 **Certificate of Appreciation** from **Sri Lanka Telecom** for exceptional performance in developing the SLT PEOTV Sales Dashboard and Reports system
 
-### 🎓 **Academic Excellence**
+### 🎓 Academic Excellence
 - **Grade 13 Proficiency** - Commerce Stream (2019-2022)
   - Economics: A
   - Business Studies: B
@@ -383,7 +255,9 @@ Champions of the **SCC Hundred Cricket Tournament** (December 2023 - January 202
 
 <div align="center">
 
-Visit my **[Portfolio Website](https://venukasirimanneportfolio.netlify.app/)** to see more projects, demonstrations, and case studies.
+Visit my **[Portfolio Website](https://venukasirimanneportfolio.netlify.app/)** to see detailed project demonstrations and case studies.
+
+**Browse my [GitHub repositories](https://github.com/siri200211?tab=repositories)** to explore all 15+ projects
 
 </div>
 
@@ -396,7 +270,7 @@ Visit my **[Portfolio Website](https://venukasirimanneportfolio.netlify.app/)** 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venuka-sirimanne21-)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siri200211)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globaltransaction&logoColor=white)](https://venukasirimanneportfolio.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venukasirimanne1121@gmail.com)
 
 </div>
 
