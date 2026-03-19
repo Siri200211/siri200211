@@ -109,14 +109,15 @@ interests:
 
 <div align="center">
 
-### 15+ Projects Across Multiple Domains
+### 🚀 20+ Projects Across MERN & Enterprise Systems
 
 **Featured Focus Areas:**
-- 📊 Data Dashboards & Analytics
-- 👥 Employee Management Systems
-- 🏨 Inventory & Logistics
-- 🛡️ Security & Authentication
-- 💰 Financial & Business Systems
+- 📊 Data Dashboards & Analytics  
+- 🏢 Enterprise Web Applications 
+- 👥 Employee & Resource Management Systems  
+- 🏨 Inventory, Logistics & Operations  
+- 🛡️ Authentication & Secure Systems  
+- 💼 Financial & Business Solutions  
 
 </div>
 
