@@ -129,11 +129,11 @@ interests:
 
 ```mermaid
 graph LR
-    A["15+ Projects"] -->|"MERN"| B["Data Dashboards"]
-    A -->|"Full Stack"| C["Web Apps"]
-    A -->|"Traditional"| D["Legacy Systems"]
+    A["20+ Projects"] -->|"MERN"| B["Data Dashboards"]
+    A -->|"Enterprise"| C["Angular + .NET Apps"]
+    A -->|"Full Stack"| D["Web Applications"]
     
-    B --> E["✅ Production"]
+    B --> E["✅ Production Ready"]
     C --> E
     D --> E
 ```
@@ -144,16 +144,18 @@ graph LR
 
 <div align="center">
 
-| Technology | Usage | Expertise |
-|-----------|-------|-----------|
-| **React** | 100% | ████████░░ |
-| **Node.js** | 100% | ████████░░ |
-| **MongoDB** | 80% | ███████░░░ |
-| **Express.js** | 100% | ████████░░ |
-| **JavaScript** | 100% | ████████░░ |
-| **TypeScript** | 75% | ███████░░░ |
-| **MySQL** | 65% | ██████░░░░ |
-| **Authentication** | 80% | ███████░░░ |
+| Technology                    | Usage | Expertise  |
+| ----------------------------- | ----- | ---------- |
+| **React**                     | 100%  | █████████░ |
+| **Angular**                   | 80%   | ████████░░ |
+| **Node.js**                   | 100%  | █████████░ |
+| **.NET**                      | 80%   | ████████░░ |
+| **Spring Boot**               | 70%   | ███████░░░ |
+| **MongoDB**                   | 85%   | ████████░░ |
+| **MySQL**                     | 85%   | ████████░░ |
+| **MS SQL**                    | 85%   | ████████░░ |
+| **JavaScript / TypeScript**   | 100%  | █████████░ |
+| **Authentication & Security** | 85%   | ████████░░ |
 
 </div>
 
@@ -162,13 +164,15 @@ graph LR
 <div align="center">
 
 ```
-Frontend (React, Next.js)
+Frontend (React, Next.js, Angular)
          ↓
-API Gateway (Node.js)
+API Layer (Node.js / .NET / Spring Boot)
          ↓
-Application Servers (Express.js)
+Application Services (Business Logic)
          ↓
-Database Layer (MongoDB, MySQL, SQL Server)
+Database Layer (MongoDB, MySQL, MS SQL)
+         ↓
+Cloud & Deployment (AWS, Azure)
 ```
 
 </div>
@@ -184,21 +188,6 @@ Database Layer (MongoDB, MySQL, SQL Server)
 
 </div>
 
-### Project Timeline
-
-<div align="center">
-
-```
-2023: Insurance System (PHP, MySQL)
-  ↓
-2024: Employee Management → Fault Analysis
-  ↓
-2025: Sales Dashboard → Hotel Stock System
-  ↓
-Present: 15+ Projects in Production
-```
-
-</div>
 
 ---
 
