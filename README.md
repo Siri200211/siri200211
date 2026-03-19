@@ -4,7 +4,7 @@
 
 ### Full Stack Developer | Software Engineering Undergraduate | Tech Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=667EEA&center=true&vCenter=true&random=false&width=700&lines=Building+scalable+web+applications;MERN+Stack+Specialist;Passionate+about+clean+code;Problem+solver+%26+learner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=667EEA&center=true&vCenter=true&random=false&width=700&lines=Building+scalable+web+applications;MERN+%2B+Enterprise+Stack+Developer;Angular+%7C+.NET+%7C+Spring+Boot;Problem+solver+%26+continuous+learner" alt="Typing SVG" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=siri200211&label=Profile%20Views&color=667eea&style=for-the-badge)](https://github.com/siri200211)
 [![GitHub Follow](https://img.shields.io/github/followers/siri200211?style=for-the-badge&logo=github)](https://github.com/siri200211)
@@ -22,24 +22,28 @@ location: Panagoda, Sri Lanka
 university: Sri Lanka Institute of Information Technology (SLIIT)
 graduation: 2026
 
+currently_working_at:
+  - American Water System (Pvt) Ltd
+
 currently_working_on:
-  - Advanced MERN Stack Applications
+  - MERN Stack Applications
+  - Angular + .NET Enterprise Systems
   - RESTful API Development
   - Real-time Data Dashboards
   - System Design & Architecture
 
 currently_learning:
-  - Next.js & Advanced Frontend Patterns
-  - AWS Cloud Services
   - Microservices Architecture
-  - TypeScript Best Practices
+  - AWS & Cloud Deployment
+  - Advanced TypeScript
+  - Backend Optimization
 
 interests:
-  - Full Stack Web Development
+  - Full Stack Development
   - Backend Architecture
-  - Data-Driven Applications
+  - Scalable Systems
   - Problem Solving
-  - Open Source Contribution
+  - Open Source
 ```
 
 ---
