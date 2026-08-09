@@ -51,7 +51,7 @@ interests:
 ## 💼 Professional Experience
 
 ### **Sri Lanka Telecom (Intern) - Full Stack Developer**
-**Sept 2024 - Mar 2025**
+**Sept 2024 - Sept 2025**
 
 - Developed **SLT PEOTV Sales Reports & Dashboard** - A comprehensive MERN web application for managing and analyzing PEO TV sales data
 - Implemented CSV upload functionality with monthly categorized exports
